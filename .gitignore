@@ -1,0 +1,10 @@
+data/raw/
+data/processed/
+artifacts/
+__pycache__/
+*.pyc
+.env
+venv/
+*.pkl
+*.joblib
+.ipynb_checkpoints/
